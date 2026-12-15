@@ -585,6 +585,7 @@ ul {
   max-width: 68px !important;
   max-height: 68px !important;
   margin: 0 auto 14px !important;
+  background-color: #ffffff !important;
   border-radius: 50% !important;
   overflow: hidden !important;
   display: flex !important;
@@ -598,15 +599,10 @@ ul {
   height: 100% !important;
   max-width: 100% !important;
   max-height: 100% !important;
-  object-fit: cover !important;
-  object-position: center top !important;
+  object-fit: contain !important;
   display: block !important;
 }
-
-
-
-
-
+
 .inst-role {
     display: inline-block;
     font-size: 0.78rem;
