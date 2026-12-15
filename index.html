@@ -4,33 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>المنظمة المغربية للإغاثة والإنقاذ - جهة الدار البيضاء سطات | O.M.S.A</title>
-    <meta name="description" content="البوابة الرسمية للمنظمة المغربية للإغاثة والإنقاذ - جهة الدار البيضاء سطات. التكوين في الإسعافات الأولية، الإغاثة، والعمل التطوعي.">
-    <!-- خط كايرو الاحترافي -->
+    <meta name="description" content="البوابة الرسمية للمنظمة المغربية للإغاثة والإنقاذ - جهة الدار البيضاء سطات. التكوين في الإسعافات الأولية، الإغاثة، المؤطرين والجمعيات الشريكة.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <!-- أيقونات FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- ملف التنسيق الخاص بنا -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- الشريط العلوي السريع (Top Emergency & Languages Bar) -->
+    <!-- الشريط العلوي السريع -->
     <div class="top-bar">
         <div class="container top-bar-flex">
             <div class="emergency-ticker">
-                <span class="badge-urgent"><i class="fa-solid fa-phone-volume"></i> أرقام التنسيق والتواصل الجهوي:</span>
+                <span class="badge-urgent"><i class="fa-solid fa-phone-volume"></i> التنسيق الجهوي:</span>
                 <a href="tel:0609604626">0609604626</a> |
                 <a href="tel:0617049481">0617049481</a> |
                 <a href="tel:0600951523">0600951523</a> |
                 <a href="tel:0705180106">0705180106</a> |
                 <a href="tel:0706117110">0706117110</a>
             </div>
-            <div class="lang-switcher">
-                <button class="lang-btn active" data-lang="ar">العربية</button>
-                <button class="lang-btn" data-lang="zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</button>
-                <button class="lang-btn" data-lang="fr">Français</button>
+            <div class="top-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="ar">العربية</button>
+                    <button class="lang-btn" data-lang="zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</button>
+                    <button class="lang-btn" data-lang="fr">Français</button>
+                </div>
             </div>
         </div>
     </div>
@@ -55,78 +54,95 @@
             <nav class="main-nav" id="mainNav">
                 <ul>
                     <li><a href="#home" class="active">الرئيسية</a></li>
-                    <li><a href="#guidelines">المعايير والتوصيات</a></li>
-                    <li><a href="#trainings">البرامج التكوينية</a></li>
-                    <li><a href="#resources">موارد الإسعاف</a></li>
-                    <li><a href="#news">المستجدات والأنشطة</a></li>
-                    <li><a href="#contact" class="nav-cta">انخرط معنا</a></li>
+                    
+                    <!-- قائمة منسدلة لأنواع التدريبات -->
+                    <li class="has-dropdown">
+                        <a href="#trainings">أنواع التدريبات <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#trainings" data-select-filter="basic">الإسعاف الأولي المدني (PSC1)</a></li>
+                            <li><a href="#trainings" data-select-filter="team">الإسعاف في فريق (PSE1 / PSE2 / CFAPSE)</a></li>
+                            <li><a href="#trainings" data-select-filter="work">مسعف منقذ في العمل (SST)</a></li>
+                            <li><a href="#trainings" data-select-filter="work">مكافحة الحرائق (FFC)</a></li>
+                            <li><a href="#trainings" data-select-filter="basic">الإسعاف النفسي الأولي (PFA)</a></li>
+                            <li><a href="#trainings" data-select-filter="work">رعاية المسنين والإسعاف</a></li>
+                            <li><a href="#trainings" data-select-filter="tot">تكوين المكونين (ToT) و (PDM)</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#instructors">هيئة المؤطرين</a></li>
+                    <li><a href="#partners">الجمعيات الشريكة</a></li>
+                    <li><a href="#resources">الموارد والاختبارات</a></li>
+                    
+                    <!-- زر فتح نافذة تسجيل الدخول -->
+                    <li>
+                        <button type="button" class="btn-login-nav" id="openLoginBtn">
+                            <i class="fa-solid fa-right-to-bracket"></i> تسجيل الدخول
+                        </button>
+                    </li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <!-- قسم الواجهة الرئيسية (Hero Section) -->
+    <!-- الواجهة الرئيسية (Hero Section) -->
     <section id="home" class="hero-section">
-        <div class="hero-overlay"></div>
         <div class="container hero-content">
             <span class="hero-hashtag">#الإسعاف_الأولي_للجميع</span>
-            <h2>منصة المنظمة المغربية للإغاثة والإنقاذ للمعايير والتكوين في الإسعافات الأولية</h2>
-            <p>نعمل بجهة الدار البيضاء - سطات على نشر ثقافة السلامة، تأهيل المسعفين والمدربين وفق أحدث المعايير العلمية والبيداغوجية، وتعزيز صمود المجتمع في مواجهة الطوارئ.</p>
+            <h2>منصة المنظمة المغربية للإغاثة والإنقاذ للمعايير والتكوين الميداني</h2>
+            <p>نعمل بجهة الدار البيضاء - سطات على تأهيل المسعفين والمؤطرين وفق أحدث المعايير العلمية والبيداغوجية، وبشراكة وثيقة مع النسيج الجمعوي والمؤسساتي.</p>
             
-            <!-- شريط البحث الذكي عن الموارد والبروتوكولات -->
             <div class="hero-search-box">
-                <input type="text" id="resourceSearchInput" placeholder="ابحث عن بروتوكول إسعافي، دورة تكوينية (PSC1, PSE1, SST...) أو دليل...">
+                <input type="text" id="resourceSearchInput" placeholder="ابحث عن تكوين (PSC1, PSE1, SST, FFC...) أو مؤطر أو جمعية شريكة...">
                 <button id="resourceSearchBtn"><i class="fa-solid fa-magnifying-glass"></i> بحث</button>
             </div>
         </div>
     </section>
 
-    <!-- بطاقات الولوج السريع الثلاث (3 Core Pillars - مطابقة لتصميم الموقع المرجعي) -->
+    <!-- بطاقات الولوج السريع الثلاث -->
     <section class="pillars-section">
         <div class="container pillars-grid">
-            <a href="#resources" class="pillar-card">
-                <div class="pillar-icon"><i class="fa-solid fa-book-medical"></i></div>
-                <h3>موارد الإسعافات الأولية</h3>
-                <p>تصفح وحمّل أحدث الأدلة، الحقائب البيداغوجية، والمراجع العلمية المعتمدة من طرف المنظمة.</p>
-                <span class="pillar-link">استكشف الموارد <i class="fa-solid fa-arrow-left"></i></span>
-            </a>
-
-            <a href="#guidelines" class="pillar-card highlight-card">
-                <div class="pillar-icon"><i class="fa-solid fa-file-shield"></i></div>
-                <h3>التوصيات والمعايير المرجعية</h3>
-                <p>البروتوكولات المحدثة للإنعاش القلبي الرئوي، التدخل في الحوادث، والإسعاف النفسي الأولي.</p>
-                <span class="pillar-link">اطلع على المعايير <i class="fa-solid fa-arrow-left"></i></span>
-            </a>
-
             <a href="#trainings" class="pillar-card">
-                <div class="pillar-icon"><i class="fa-solid fa-user-doctor"></i></div>
-                <h3>التكوينات والمشاريع الميدانية</h3>
-                <p>برامج تكوين المسعفين، تكوين المكونين (ToT)، والورشات التوعوية بالمدارس ومراكز الشباب.</p>
-                <span class="pillar-link">سجل في التكوينات <i class="fa-solid fa-arrow-left"></i></span>
+                <div class="pillar-icon"><i class="fa-solid fa-kit-medical"></i></div>
+                <h3>أنواع التدريبات المعتمدة</h3>
+                <p>تصفح كافة المسارات التكوينية في الإسعاف الأولي، الإنقاذ الجماعي، السلامة المهنية، ورعاية المسنين.</p>
+                <span class="pillar-link">استكشف التدريبات <i class="fa-solid fa-arrow-left"></i></span>
+            </a>
+
+            <a href="#instructors" class="pillar-card highlight-card">
+                <div class="pillar-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+                <h3>قائمة المؤطرين والمدربين</h3>
+                <p>تعرف على الفريق البيداغوجي للمنظمة من مدربي الإسعافات الأولية، الأطر الصحية، وخبراء التأطير.</p>
+                <span class="pillar-link">تصفح المؤطرين <i class="fa-solid fa-arrow-left"></i></span>
+            </a>
+
+            <a href="#partners" class="pillar-card">
+                <div class="pillar-icon"><i class="fa-solid fa-handshake"></i></div>
+                <h3>الجمعيات الشريكة والتنسيقية</h3>
+                <p>اطلع على شبكة الجمعيات والمراكز التربوية والاجتماعية المتعاقدة معنا في المبادرات الميدانية.</p>
+                <span class="pillar-link">عرض الشركاء <i class="fa-solid fa-arrow-left"></i></span>
             </a>
         </div>
     </section>
 
-    <!-- قسم المعايير والبروتوكولات الإسعافية (Guidelines & Standards) -->
-    <section id="guidelines" class="section-padding bg-light">
+    <!-- قسم أنواع التدريبات والمعايير (Training Programs) -->
+    <section id="trainings" class="section-padding bg-light">
         <div class="container">
             <div class="section-header">
-                <span class="sub-title">المرجعية العلمية والبيداغوجية</span>
-                <h2>المعايير الدولية والوطنية للإسعاف والإنقاذ</h2>
-                <p>تعتمد المنظمة المغربية للإغاثة والإنقاذ (O.M.S.A) مناهج دقيقة مبنية على الأدلة العلمية لتوحيد ممارسات التدخل.</p>
+                <span class="sub-title">المناهج التكوينية المعتمدة</span>
+                <h2>أنواع التدريبات والبرامج التأهيلية</h2>
+                <p>تقدم المنظمة المغربية للإغاثة والإنقاذ (O.M.S.A) برامج تدريبية متكاملة تجمع بين التأطير النظري والمحاكاة الميدانية.</p>
             </div>
 
-            <!-- أزرار تصفية الفئات -->
+            <!-- أزرار تصفية أنواع التدريبات -->
             <div class="filter-tabs" id="filterTabs">
-                <button class="filter-btn active" data-filter="all">جميع التخصصات</button>
-                <button class="filter-btn" data-filter="basic">الإسعاف الأولي الأساسي</button>
-                <button class="filter-btn" data-filter="team">الإسعاف الجماعي والإنقاذ</button>
-                <button class="filter-btn" data-filter="work">السلامة المهنية والخاصة</button>
-                <button class="filter-btn" data-filter="tot">تأهيل المدربين</button>
+                <button class="filter-btn active" data-filter="all">جميع التدريبات</button>
+                <button class="filter-btn" data-filter="basic">الإسعاف الأساسي والنفسي</button>
+                <button class="filter-btn" data-filter="team">الإسعاف الجماعي (PSE / CFAPSE)</button>
+                <button class="filter-btn" data-filter="work">السلامة المهنية والحرائق</button>
+                <button class="filter-btn" data-filter="tot">تأهيل المؤطرين والقيادة</button>
             </div>
 
-            <!-- شبكة البرامج والتكوينات -->
-            <div id="trainings" class="programs-grid">
+            <div class="programs-grid">
                 <div class="program-card" data-category="basic">
                     <div class="program-badge">PSC1</div>
                     <h3>الإسعافات الأولية المدنية - المستوى الأول</h3>
@@ -142,8 +158,18 @@
                     <h3>الإسعاف الأولي في فريق (المستوى 1 و 2)</h3>
                     <p>التدخل المنظم ضمن فرق الإغاثة باستخدام المعدات المتخصصة، تثبيت الكسور، والإجلاء الآمن للمصابين.</p>
                     <div class="program-meta">
-                        <span><i class="fa-solid fa-kit-medical"></i> تدريب تطبيقي مكثف</span>
+                        <span><i class="fa-solid fa-kit-medical"></i> تدريب تطبيقي</span>
                         <span><i class="fa-solid fa-shield-heart"></i> فرق التدخل</span>
+                    </div>
+                </div>
+
+                <div class="program-card" data-category="team">
+                    <div class="program-badge">CFAPSE</div>
+                    <h3>شهادة الكفاءة في الإسعاف الجماعي</h3>
+                    <p>التأهيل المتقدم لإدارة التدخلات الميدانية الكبرى، التغطية الصحية للتظاهرات، والعمل التنسيقي.</p>
+                    <div class="program-meta">
+                        <span><i class="fa-solid fa-truck-medical"></i> مستوى متقدم</span>
+                        <span><i class="fa-solid fa-award"></i> كفاءة ميدانية</span>
                     </div>
                 </div>
 
@@ -177,16 +203,6 @@
                     </div>
                 </div>
 
-                <div class="program-card" data-category="tot">
-                    <div class="program-badge">ToT</div>
-                    <h3>تكوين المكونين والمنشطين في الإسعاف</h3>
-                    <p>برنامج تأهيلي متكامل لتطوير المهارات العلمية والبيداغوجية وتقنيات التنشيط لإعداد مدربين معتمدين.</p>
-                    <div class="program-meta">
-                        <span><i class="fa-solid fa-chalkboard-user"></i> برنامج 2026 - 2027</span>
-                        <span><i class="fa-solid fa-award"></i> تأهيل بيداغوجي</span>
-                    </div>
-                </div>
-
                 <div class="program-card" data-category="work">
                     <div class="program-badge">رعاية المسنين</div>
                     <h3>الإسعاف والعناية بالأشخاص المسنين</h3>
@@ -198,45 +214,234 @@
                 </div>
 
                 <div class="program-card" data-category="tot">
-                    <div class="program-badge">PDM</div>
-                    <h3>تطوير المهارات القيادية والإيجابية</h3>
-                    <p>تعزيز روح المبادرة، التواصل الفعال أثناء الأزمات، وإدارة الفرق التطوعية والميدانية بكفاءة.</p>
+                    <div class="program-badge">Formateur / PDM</div>
+                    <h3>تكوين المؤطرين وتطوير المهارات القيادية</h3>
+                    <p>برنامج تأهيلي لإعداد مدربين معتمدين في الإسعاف (Formateur en Secourisme) وتطوير العقلية الإيجابية (PDM).</p>
                     <div class="program-meta">
-                        <span><i class="fa-solid fa-compass"></i> قيادة وتأطير</span>
-                        <span><i class="fa-solid fa-users-gear"></i> للمتطوعين</span>
+                        <span><i class="fa-solid fa-chalkboard-user"></i> 2026 - 2027</span>
+                        <span><i class="fa-solid fa-compass"></i> تأطير وقيادة</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- شريط الإحصائيات والأثر الميداني -->
-    <section class="stats-banner">
-        <div class="container stats-grid">
-            <div class="stat-item">
-                <i class="fa-solid fa-hand-holding-medical"></i>
-                <span class="stat-number" data-target="1500">0</span>
-                <p>مستفيد من الدورات التكوينية</p>
+    <!-- =========================================
+         قسم قائمة المؤطرين والمدربين (Instructors)
+         ========================================= -->
+    <section id="instructors" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">الفريق البيداغوجي والتقني</span>
+                <h2>قائمة المؤطرين والمدربين المعتمدين</h2>
+                <p>نخبة من المدربين والأطر الصحية والتقنية الساهرين على تأطير الدورات التكوينية والورشات الميدانية بجهة الدار البيضاء - سطات.</p>
             </div>
-            <div class="stat-item">
-                <i class="fa-solid fa-school"></i>
-                <span class="stat-number" data-target="45">0</span>
-                <p>حملة تحسيسية بالمؤسسات التعليمية</p>
-            </div>
-            <div class="stat-item">
-                <i class="fa-solid fa-handshake-angle"></i>
-                <span class="stat-number" data-target="12">0</span>
-                <p>شراكة جمعوية ومؤسساتية</p>
-            </div>
-            <div class="stat-item">
-                <i class="fa-solid fa-user-nurse"></i>
-                <span class="stat-number" data-target="120">0</span>
-                <p>مسعف ومتطوع نشيط بالجهة</p>
+
+            <div class="instructors-grid">
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <span class="inst-role">مؤطر ومنسق الدورات التكوينية</span>
+                    <h3>بوقسم الحسين</h3>
+                    <p>تأطير برامج الإسعاف الأولي، التنسيق الإداري والميداني، وتدبير المشاريع التكوينية بالجهة.</p>
+                    <div class="inst-tags">
+                        <span>إسعاف أولي</span>
+                        <span>تنسيق جهوي</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <span class="inst-role">مدرب متخصص في الإنعاش</span>
+                    <h3>عبد العزيز الوريدي</h3>
+                    <p>مؤطر في تقنيات الإنعاش القلبي الرئوي (CPR) والتدخلات الإسعافية المستعجلة.</p>
+                    <div class="inst-tags">
+                        <span>الإنعاش القلبي</span>
+                        <span>PSE1 / PSE2</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-truck-medical"></i></div>
+                    <span class="inst-role">مؤطر وخبير النقل الإسعافي</span>
+                    <h3>عبد المغيث الوردي</h3>
+                    <p>تأطير فرق التدخل الميداني ومعايير السلامة في النقل واللوجستيك الإسعافي.</p>
+                    <div class="inst-tags">
+                        <span>سلامة النقل</span>
+                        <span>إسعاف جماعي</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-user-nurse"></i></div>
+                    <span class="inst-role">مؤطرة في الإسعاف والرعاية</span>
+                    <h3>نادية زرار</h3>
+                    <p>تأطير الورشات التكوينية في الإسعافات الأولية الأساسية والرعاية الصحية بالمراكز.</p>
+                    <div class="inst-tags">
+                        <span>PSC1</span>
+                        <span>تأطير ميداني</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-user-nurse"></i></div>
+                    <span class="inst-role">مؤطرة في الإسعافات الأولية</span>
+                    <h3>مريم الصبار</h3>
+                    <p>تأطير المتطوعين والتلاميذ في مبادئ التدخل السريع والوقاية من الحوادث المنزلية والمدرسية.</p>
+                    <div class="inst-tags">
+                        <span>تحسيس مدرسي</span>
+                        <span>إسعاف أساسي</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-user-nurse"></i></div>
+                    <span class="inst-role">مؤطرة في الإسعاف والتنشيط</span>
+                    <h3>شيماء مرشيد</h3>
+                    <p>تنشيط الدورات التكوينية والتطبيقية وتأطير حصص المحاكاة الإسعافية.</p>
+                    <div class="inst-tags">
+                        <span>محاكاة ميدانية</span>
+                        <span>PSC1</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-kit-medical"></i></div>
+                    <span class="inst-role">مؤطر في الإسعاف والإنقاذ</span>
+                    <h3>عياد عبسي</h3>
+                    <p>تأطير المسعفين في تقنيات تثبيت الإصابات، الإخلاء، والتعامل مع الحالات الطارئة.</p>
+                    <div class="inst-tags">
+                        <span>تقنيات الإنقاذ</span>
+                        <span>PSE</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-user-doctor"></i></div>
+                    <span class="inst-role">مؤطرة في الإسعاف والعناية</span>
+                    <h3>ربيعة لخشل</h3>
+                    <p>تأطير الدورات التكوينية في الإسعاف الأولي ومواكبة الأنشطة الاجتماعية والصحية.</p>
+                    <div class="inst-tags">
+                        <span>رعاية صحية</span>
+                        <span>إسعاف أولي</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-shield-heart"></i></div>
+                    <span class="inst-role">مؤطر في الإسعاف الميداني</span>
+                    <h3>عبد الواحد الهندة</h3>
+                    <p>تأطير الفرق الميدانية والمشاركة في القوافل التحسيسية والتداريب العملية.</p>
+                    <div class="inst-tags">
+                        <span>تدخل ميداني</span>
+                        <span>سلامة عامة</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-user-check"></i></div>
+                    <span class="inst-role">مؤطر ومسعف متطوع</span>
+                    <h3>عبد الكريم نايت عمار</h3>
+                    <p>تأطير حصص الإسعاف الأولي والمواكبة التقنية للمتطوعين الجدد بالمنظمة.</p>
+                    <div class="inst-tags">
+                        <span>تأطير المتطوعين</span>
+                        <span>PSC1</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <span class="inst-role">مسعفة معتمدة ومؤطرة ميدانية</span>
+                    <h3>فاطمة الزهراء البحري</h3>
+                    <p>تأطير الورشات التوعوية والمشاركة الفعالة في برامج الإسعاف والعمل التضامني.</p>
+                    <div class="inst-tags">
+                        <span>عمل تضامني</span>
+                        <span>إسعاف أولي</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-comments"></i></div>
+                    <span class="inst-role">مؤطر مهارات التواصل والخطابة</span>
+                    <h3>أمين نزار</h3>
+                    <p>تأطير ورشات التواصل الفعال، الإلقاء، وثقة المؤطر أمام الجمهور أثناء الدورات.</p>
+                    <div class="inst-tags">
+                        <span>تواصل وتنشيط</span>
+                        <span>ToT</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="inst-avatar"><i class="fa-solid fa-compass"></i></div>
+                    <span class="inst-role">مدرب التنمية الذاتية والقيادة</span>
+                    <h3>عزيز بوحميدة</h3>
+                    <p>تأطير برامج تطوير المهارات القيادية، إدارة الذات، والعمل الجماعي للمتطوعين.</p>
+                    <div class="inst-tags">
+                        <span>تنمية ذاتية</span>
+                        <span>PDM</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- قسم الموارد الرقمية والمنصات (Resources Section) -->
+    <!-- =========================================
+         قسم قائمة الجمعيات الشريكة والتنسيقية (Partners)
+         ========================================= -->
+    <section id="partners" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">الشراكة والتنسيق الميداني</span>
+                <h2>الجمعيات والمراكز الشريكة والتنسيقية</h2>
+                <p>نشتغل في إطار اتفاقيات شراكة وتنسيق مشترك لتعزيز التكوين في الإسعاف الأولي والعمل الاجتماعي والإنساني.</p>
+            </div>
+
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <div class="partner-icon"><i class="fa-solid fa-people-group"></i></div>
+                    <span class="partner-type">شراكة استراتيجية وتنسيق مشترك</span>
+                    <h3>جمعية البداية (Association Al Bidaya)</h3>
+                    <p>تنسيق مشترك في تنظيم الدورات التكوينية في الإسعاف الأولي، تكوين المكونين، القوافل الطبية، والأنشطة التضامنية.</p>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-icon"><i class="fa-solid fa-wheelchair"></i></div>
+                    <span class="partner-type">اتفاقية شراكة وتعاون</span>
+                    <h3>جمعية الصداقة المغربية للمعاقين (فرع مولاي رشيد)</h3>
+                    <p>تنظيم ملتقيات تحسيسية وتضامنية وبرامج مخصصة للإسعاف الملائم للأشخاص في وضعية إعاقة.</p>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <span class="partner-type">اتفاقية شراكة صحية</span>
+                    <h3>الجمعية المغربية للمصابين بالهيموفيليا</h3>
+                    <p>التعاون في التوعية الصحية وتلقين بروتوكولات الإسعاف الأولي الخاصة بحالات النزيف والهيموفيليا.</p>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <span class="partner-type">اتفاقية شراكة تربوية</span>
+                    <h3>جمعية الناشئة للتربية والثقافة</h3>
+                    <p>تأطير الناشئة والشباب في مبادئ الإسعاف الأولي والوقاية داخل الفضاءات التربوية والثقافية.</p>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-icon"><i class="fa-solid fa-children"></i></div>
+                    <span class="partner-type">تعاون ومواكبة اجتماعية</span>
+                    <h3>قرية الأطفال المسعفين (SOS دار بوعزة)</h3>
+                    <p>تنظيم ورشات حول السلامة المنزلية، الإسعاف الأولي للأمهات والأطفال، وأيام تضامنية.</p>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-icon"><i class="fa-solid fa-school-flag"></i></div>
+                    <span class="partner-type">تنسيق تربوي وتكويني</span>
+                    <h3>مركز الفرصة الثانية عثمان بن عفان</h3>
+                    <p>مبادرات تحسيسية وتكوينية لتأهيل الشباب والمتعلمين في مهارات التدخل الأولي والسلامة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الموارد الرقمية والاختبارات (Resources) -->
     <section id="resources" class="section-padding">
         <div class="container">
             <div class="section-header">
@@ -250,16 +455,16 @@
                     <div class="res-content">
                         <h4>الدليل التطبيقي للإسعافات الأولية</h4>
                         <p>ملخص شامل للخطوات الأساسية للتدخل السريع وحماية المصابين قبل وصول سيارات الإسعاف.</p>
-                        <a href="#contact" class="btn-outline-sm">طلب النسخة الرقمية</a>
+                        <button type="button" class="btn-outline-sm open-login-trigger">الولوج عبر فضاء الأعضاء</button>
                     </div>
                 </div>
 
                 <div class="resource-box">
                     <div class="res-icon"><i class="fa-solid fa-laptop-file"></i></div>
                     <div class="res-content">
-                        <h4>منصة التقييم والاختبارات</h4>
+                        <h4>منصة الاختبارات (رعاية المسنين والإسعاف)</h4>
                         <p>فضاء مخصص لاجتياز الاختبارات النظرية للمتدربين في برامج رعاية المسنين والإسعاف الأولي.</p>
-                        <a href="https://forms.gle/aRJYrRS18nGBLNb9A" target="_blank" class="btn-outline-sm">الولوج للاختبار</a>
+                        <a href="https://forms.gle/aRJYrRS18nGBLNb9A" target="_blank" class="btn-outline-sm">الولوج للاختبار المباشر</a>
                     </div>
                 </div>
 
@@ -267,61 +472,9 @@
                     <div class="res-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
                     <div class="res-content">
                         <h4>التطبيق الذكي للتنبيه الإسعافي</h4>
-                        <p>نظام رقمي لتسهيل الاستجابة السريعة وتوجيه المسعفين في الحالات الطارئة بالمناطق الحضرية والقروية.</p>
+                        <p>نظام رقمي لتسهيل الاستجابة السريعة وتوجيه المسعفين في الحالات الطارئة بدون انترنت.</p>
                         <span class="badge-soon">قيد التطوير الميداني</span>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- قسم المستجدات والأنشطة والشركاء (News & Partners) -->
-    <section id="news" class="section-padding bg-light">
-        <div class="container">
-            <div class="section-header">
-                <span class="sub-title">الحصيلة الميدانية</span>
-                <h2>أحدث الأنشطة والمبادرات التضامنية</h2>
-            </div>
-
-            <div class="news-grid">
-                <article class="news-card">
-                    <div class="news-tag">تكوين مستمر</div>
-                    <div class="news-body">
-                        <span class="news-date"><i class="fa-regular fa-calendar"></i> نونبر 2026 - يوليوز 2027</span>
-                        <h3>انطلاق برنامج تكوين المكونين والمنشطين في الإسعافات الأولية</h3>
-                        <p>دورة تأهيلية ممتدة بمعدل حصتين إلى ثلاث حصص شهرياً لتعزيز الكفاءات العلمية والبيداغوجية لأطر المنظمة بالجهة.</p>
-                    </div>
-                </article>
-
-                <article class="news-card">
-                    <div class="news-tag">عمل تضامني</div>
-                    <div class="news-body">
-                        <span class="news-date"><i class="fa-regular fa-calendar"></i> دجنبر 2026</span>
-                        <h3>ملتقيات تحسيسية ومبادرات اجتماعية لفائدة الأشخاص في وضعية إعاقة والمسنين</h3>
-                        <p>تنظيم أيام تضامنية وفحوصات وتوعية صحية بشراكة مع النسيج الجمعوي بالدار البيضاء.</p>
-                    </div>
-                </article>
-
-                <article class="news-card">
-                    <div class="news-tag">تحسيس مدرسي</div>
-                    <div class="news-body">
-                        <span class="news-date"><i class="fa-regular fa-calendar"></i> الموسم الدراسي 2026 - 2027</span>
-                        <h3>قافلة السلامة والإسعاف الأولي بالمؤسسات التعليمية</h3>
-                        <p>ورشات تطبيقية لتلقين التلاميذ والأطر التربوية مبادئ التدخل الأولي والوقاية من الحوادث المدرسية.</p>
-                    </div>
-                </article>
-            </div>
-
-            <!-- شريط الشركاء -->
-            <div class="partners-section">
-                <h3>شركاؤنا في العمل الجمعوي والإنساني</h3>
-                <div class="partners-list">
-                    <span class="partner-pill">جمعية البداية</span>
-                    <span class="partner-pill">الجمعية المغربية للمصابين بالهيموفيليا</span>
-                    <span class="partner-pill">جمعية الصداقة المغربية للمعاقين (فرع مولاي رشيد)</span>
-                    <span class="partner-pill">جمعية الناشئة للتربية والثقافة</span>
-                    <span class="partner-pill">مركز الفرصة الثانية عثمان بن عفان</span>
-                    <span class="partner-pill">قرية الأطفال المسعفين</span>
                 </div>
             </div>
         </div>
@@ -346,13 +499,13 @@
             </div>
 
             <div class="footer-links">
-                <h4>روابط سريعة</h4>
+                <h4>أقسام البوابة</h4>
                 <ul>
                     <li><a href="#home">الرئيسية</a></li>
-                    <li><a href="#guidelines">المعايير والتوصيات</a></li>
-                    <li><a href="#trainings">البرامج التكوينية (PSC1 / PSE1)</a></li>
-                    <li><a href="#resources">المكتبة الرقمية</a></li>
-                    <li><a href="https://forms.gle/aRJYrRS18nGBLNb9A" target="_blank">استمارة الاختبار والتسجيل</a></li>
+                    <li><a href="#trainings">أنواع التدريبات المعتمدة</a></li>
+                    <li><a href="#instructors">قائمة المؤطرين والمدربين</a></li>
+                    <li><a href="#partners">الجمعيات الشريكة والتنسيقية</a></li>
+                    <li><a href="https://forms.gle/aRJYrRS18nGBLNb9A" target="_blank">بوابة اختبار رعاية المسنين</a></li>
                 </ul>
             </div>
 
@@ -375,7 +528,60 @@
         </div>
     </footer>
 
-    <!-- ملف الجافاسكريبت -->
+    <!-- =========================================
+         نافذة تسجيل الدخول (Login Modal)
+         ========================================= -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal-box">
+            <button type="button" class="modal-close" id="closeLoginBtn" aria-label="إغلاق">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="modal-header">
+                <img src="images/logo.png" alt="شعار O.M.S.A" class="modal-logo">
+                <h3>فضاء تسجيل الدخول</h3>
+                <p>المنظمة المغربية للإغاثة والإنقاذ - جهة الدار البيضاء سطات</p>
+            </div>
+
+            <!-- اختيار نوع الحساب -->
+            <div class="role-selector">
+                <button type="button" class="role-btn active" data-role="instructor">
+                    <i class="fa-solid fa-chalkboard-user"></i> مؤطر / مدرب
+                </button>
+                <button type="button" class="role-btn" data-role="member">
+                    <i class="fa-solid fa-user-nurse"></i> منخرط / متدرب
+                </button>
+                <button type="button" class="role-btn" data-role="admin">
+                    <i class="fa-solid fa-user-shield"></i> الإدارة
+                </button>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="loginEmail">البريد الإلكتروني أو رقم البطاقة / الهاتف</label>
+                    <div class="input-icon-wrap">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="text" id="loginEmail" required placeholder="أدخل البريد الإلكتروني أو المعرف الخاص بك">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">كلمة المرور</label>
+                    <div class="input-icon-wrap">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="loginPassword" required placeholder="••••••••">
+                    </div>
+                </div>
+
+                <div id="loginFeedback" class="login-feedback"></div>
+
+                <button type="submit" class="btn-submit-login">
+                    <i class="fa-solid fa-right-to-bracket"></i> دخول إلى الفضاء الخاص
+                </button>
+            </form>
+        </div>
+    </div>
+
     <script src="js/main.js"></script>
 </body>
 </html>
