@@ -1,0 +1,797 @@
+/* =========================================
+   إعدادات المتغيرات والألوان المستوحاة من شعار O.M.S.A
+   ========================================= */
+:root {
+    --primary-red: #d91e26;       /* الأحمر الرسمي للشعار */
+    --dark-red: #a81218;
+    --accent-blue: #3b71ca;       /* الأزرق المستوحى من أغصان الزيتون في الشعار */
+    --dark-navy: #14213d;
+    --bg-light: #f4f7fa;
+    --white: #ffffff;
+    --text-main: #222831;
+    --text-muted: #5a6577;
+    --border-color: #e1e8f0;
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.1);
+    --radius: 10px;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    color: var(--text-main);
+    background-color: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 92%;
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 75px 0;
+}
+
+.bg-light {
+    background-color: var(--bg-light);
+}
+
+/* =========================================
+   الشريط العلوي (Top Bar)
+   ========================================= */
+.top-bar {
+    background-color: var(--dark-navy);
+    color: var(--white);
+    font-size: 0.85rem;
+    padding: 8px 0;
+    border-bottom: 2px solid var(--primary-red);
+}
+
+.top-bar-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.emergency-ticker {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.badge-urgent {
+    background-color: var(--primary-red);
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.emergency-ticker a:hover {
+    color: #ffccd0;
+    text-decoration: underline;
+}
+
+.lang-switcher {
+    display: flex;
+    gap: 6px;
+}
+
+.lang-btn {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: var(--white);
+    padding: 3px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.8rem;
+    transition: var(--transition);
+}
+
+.lang-btn.active,
+.lang-btn:hover {
+    background: var(--primary-red);
+    border-color: var(--primary-red);
+}
+
+/* =========================================
+   الرأس والقائمة (Header & Nav)
+   ========================================= */
+.main-header {
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 12px 0;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brand-logo {
+    width: 78px;
+    height: auto;
+    object-fit: contain;
+}
+
+.brand-titles .region-tag {
+    display: inline-block;
+    background: rgba(217, 30, 38, 0.1);
+    color: var(--primary-red);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 1px 8px;
+    border-radius: 4px;
+}
+
+.brand-titles h1 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--dark-navy);
+    line-height: 1.3;
+}
+
+.tifinagh-name {
+    font-size: 0.78rem;
+    color: var(--accent-blue);
+    font-weight: 600;
+}
+
+.french-name {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.main-nav a {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    padding: 6px 4px;
+    position: relative;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--primary-red);
+}
+
+.main-nav a.nav-cta {
+    background-color: var(--primary-red);
+    color: var(--white);
+    padding: 8px 18px;
+    border-radius: 6px;
+}
+
+.main-nav a.nav-cta:hover {
+    background-color: var(--dark-red);
+    color: var(--white);
+}
+
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    color: var(--dark-navy);
+    cursor: pointer;
+}
+
+/* =========================================
+   الواجهة الرئيسية (Hero Section)
+   ========================================= */
+.hero-section {
+    position: relative;
+    background: linear-gradient(135deg, var(--dark-navy) 0%, #1e3a6e 60%, var(--dark-red) 100%);
+    color: var(--white);
+    padding: 95px 0 130px;
+    text-align: center;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.hero-hashtag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 5px 16px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+}
+
+.hero-content h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+    line-height: 1.35;
+}
+
+.hero-content p {
+    font-size: 1.08rem;
+    color: #e2e8f0;
+    margin-bottom: 32px;
+}
+
+.hero-search-box {
+    display: flex;
+    max-width: 650px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 50px;
+    padding: 6px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.hero-search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px 20px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    border-radius: 50px;
+    color: var(--text-main);
+}
+
+.hero-search-box button {
+    background: var(--primary-red);
+    color: var(--white);
+    border: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.hero-search-box button:hover {
+    background: var(--dark-red);
+}
+
+/* =========================================
+   بطاقات الولوج السريع الثلاث (Core Pillars)
+   ========================================= */
+.pillars-section {
+    margin-top: -70px;
+    position: relative;
+    z-index: 10;
+    padding-bottom: 40px;
+}
+
+.pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.pillar-card {
+    background: var(--white);
+    padding: 32px 26px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    border-top: 4px solid var(--accent-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pillar-card.highlight-card {
+    border-top-color: var(--primary-red);
+}
+
+.pillar-card:hover {
+    transform: translateY(-6px);
+}
+
+.pillar-icon {
+    width: 56px;
+    height: 56px;
+    background: rgba(59, 113, 202, 0.1);
+    color: var(--accent-blue);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+}
+
+.highlight-card .pillar-icon {
+    background: rgba(217, 30, 38, 0.1);
+    color: var(--primary-red);
+}
+
+.pillar-card h3 {
+    font-size: 1.25rem;
+    color: var(--dark-navy);
+    margin-bottom: 10px;
+}
+
+.pillar-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+}
+
+.pillar-link {
+    color: var(--primary-red);
+    font-weight: 700;
+    font-size: 0.92rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* =========================================
+   عناوين الأقسام والتصفية (Sections & Filters)
+   ========================================= */
+.section-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 45px;
+}
+
+.sub-title {
+    color: var(--primary-red);
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.section-header h2 {
+    font-size: 1.9rem;
+    color: var(--dark-navy);
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+}
+
+.filter-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--primary-red);
+    color: var(--white);
+    border-color: var(--primary-red);
+}
+
+/* =========================================
+   بطاقات البرامج التكوينية (Programs Grid)
+   ========================================= */
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+    gap: 24px;
+}
+
+.program-card {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.program-card:hover {
+    border-color: var(--accent-blue);
+    box-shadow: var(--shadow-md);
+}
+
+.program-badge {
+    display: inline-block;
+    background: var(--dark-navy);
+    color: var(--white);
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 4px 12px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+    align-self: flex-start;
+}
+
+.program-card h3 {
+    font-size: 1.12rem;
+    color: var(--dark-navy);
+    margin-bottom: 10px;
+}
+
+.program-card p {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+.program-meta {
+    border-top: 1px solid var(--border-color);
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+    color: var(--accent-blue);
+    font-weight: 700;
+}
+
+.exam-link {
+    color: var(--primary-red);
+    text-decoration: underline;
+}
+
+/* =========================================
+   شريط الإحصائيات (Stats Banner)
+   ========================================= */
+.stats-banner {
+    background: var(--primary-red);
+    color: var(--white);
+    padding: 55px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+
+.stat-item i {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.stat-item p {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* =========================================
+   الموارد الرقمية (Resources Grid)
+   ========================================= */
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 24px;
+}
+
+.resource-box {
+    display: flex;
+    gap: 18px;
+    background: var(--bg-light);
+    padding: 24px;
+    border-radius: var(--radius);
+    border-right: 4px solid var(--primary-red);
+}
+
+.res-icon {
+    font-size: 2rem;
+    color: var(--primary-red);
+}
+
+.res-content h4 {
+    font-size: 1.1rem;
+    color: var(--dark-navy);
+    margin-bottom: 8px;
+}
+
+.res-content p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.btn-outline-sm {
+    display: inline-block;
+    border: 1.5px solid var(--accent-blue);
+    color: var(--accent-blue);
+    padding: 5px 14px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.btn-outline-sm:hover {
+    background: var(--accent-blue);
+    color: var(--white);
+}
+
+.badge-soon {
+    display: inline-block;
+    background: #e2e8f0;
+    color: var(--dark-navy);
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+/* =========================================
+   المستجدات والشركاء (News & Partners)
+   ========================================= */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-bottom: 50px;
+}
+
+.news-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    padding: 24px;
+}
+
+.news-tag {
+    display: inline-block;
+    background: rgba(59, 113, 202, 0.12);
+    color: var(--accent-blue);
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 3px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.news-date {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.news-body h3 {
+    font-size: 1.12rem;
+    color: var(--dark-navy);
+    margin-bottom: 10px;
+}
+
+.news-body p {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+}
+
+.partners-section {
+    background: var(--white);
+    padding: 30px;
+    border-radius: var(--radius);
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+.partners-section h3 {
+    font-size: 1.25rem;
+    color: var(--dark-navy);
+    margin-bottom: 20px;
+}
+
+.partners-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.partner-pill {
+    background: var(--bg-light);
+    border: 1px solid var(--border-color);
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: var(--dark-navy);
+}
+
+/* =========================================
+   التذييل (Footer)
+   ========================================= */
+.main-footer {
+    background: var(--dark-navy);
+    color: #cbd5e1;
+    padding-top: 60px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+    padding-bottom: 45px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.footer-brand img {
+    width: 60px;
+    background: var(--white);
+    border-radius: 50%;
+    padding: 4px;
+}
+
+.footer-brand h4 {
+    color: var(--white);
+    font-size: 1.1rem;
+}
+
+.footer-brand span {
+    font-size: 0.82rem;
+    color: #94a3b8;
+}
+
+.footer-multilang {
+    margin-top: 14px;
+    font-size: 0.85rem;
+    color: #93c5fd;
+    font-weight: 600;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+    color: var(--white);
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+.footer-links h4::after,
+.footer-contact h4::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 40px;
+    height: 3px;
+    background: var(--primary-red);
+}
+
+.footer-links ul li,
+.contact-list li {
+    margin-bottom: 10px;
+    font-size: 0.92rem;
+}
+
+.footer-links a:hover,
+.contact-list a:hover {
+    color: var(--white);
+}
+
+.contact-list i {
+    color: var(--primary-red);
+    margin-left: 8px;
+    width: 18px;
+}
+
+.footer-bottom {
+    background: #0d1629;
+    padding: 18px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* =========================================
+   التجاوب مع شاشات الهواتف (Responsive)
+   ========================================= */
+@media (max-width: 900px) {
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background: var(--white);
+        box-shadow: var(--shadow-md);
+        padding: 20px;
+    }
+
+    .main-nav.open {
+        display: block;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .hero-content h2 {
+        font-size: 1.65rem;
+    }
+
+    .brand-titles h1 {
+        font-size: 1.05rem;
+    }
+}
