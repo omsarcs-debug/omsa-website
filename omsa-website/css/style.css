@@ -2,9 +2,9 @@
    إعدادات المتغيرات والألوان المستوحاة من شعار O.M.S.A
    ========================================= */
 :root {
-    --primary-red: #d91e26;       /* الأحمر الرسمي للشعار */
+    --primary-red: #d91e26;
     --dark-red: #a81218;
-    --accent-blue: #3b71ca;       /* الأزرق المستوحى من أغصان الزيتون في الشعار */
+    --accent-blue: #3b71ca;
     --dark-navy: #14213d;
     --bg-light: #f4f7fa;
     --white: #ffffff;
@@ -121,7 +121,7 @@ ul {
 }
 
 /* =========================================
-   الرأس والقائمة (Header & Nav)
+   الرأس والقائمة المنسدلة (Header & Dropdown)
    ========================================= */
 .main-header {
     background: var(--white);
@@ -145,7 +145,7 @@ ul {
 }
 
 .brand-logo {
-    width: 78px;
+    width: 76px;
     height: auto;
     object-fit: contain;
 }
@@ -161,7 +161,7 @@ ul {
 }
 
 .brand-titles h1 {
-    font-size: 1.25rem;
+    font-size: 1.22rem;
     font-weight: 800;
     color: var(--dark-navy);
     line-height: 1.3;
@@ -174,40 +174,99 @@ ul {
 }
 
 .french-name {
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
     font-weight: 600;
 }
 
-.main-nav ul {
+.main-nav > ul {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 18px;
 }
 
-.main-nav a {
-    font-weight: 700;
-    font-size: 0.95rem;
-    color: var(--text-main);
-    padding: 6px 4px;
+.main-nav > ul > li {
     position: relative;
 }
 
-.main-nav a:hover,
-.main-nav a.active {
+.main-nav > ul > li > a {
+    font-weight: 700;
+    font-size: 0.94rem;
+    color: var(--text-main);
+    padding: 8px 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.main-nav > ul > li > a:hover,
+.main-nav > ul > li > a.active {
     color: var(--primary-red);
 }
 
-.main-nav a.nav-cta {
-    background-color: var(--primary-red);
-    color: var(--white);
-    padding: 8px 18px;
-    border-radius: 6px;
+/* القائمة المنسدلة لأنواع التدريبات */
+.has-dropdown .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: var(--white);
+    min-width: 265px;
+    border-radius: 8px;
+    box-shadow: var(--shadow-md);
+    border-top: 3px solid var(--primary-red);
+    padding: 8px 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: var(--transition);
+    z-index: 1050;
 }
 
-.main-nav a.nav-cta:hover {
-    background-color: var(--dark-red);
+.has-dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 9px 18px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-main);
+    border-bottom: 1px solid var(--bg-light);
+}
+
+.dropdown-menu li:last-child a {
+    border-bottom: none;
+}
+
+.dropdown-menu li a:hover {
+    background: var(--bg-light);
+    color: var(--primary-red);
+    padding-right: 24px;
+}
+
+/* زر تسجيل الدخول في القائمة */
+.btn-login-nav {
+    background-color: var(--primary-red);
     color: var(--white);
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: var(--transition);
+}
+
+.btn-login-nav:hover {
+    background-color: var(--dark-red);
+    transform: translateY(-2px);
 }
 
 .mobile-menu-toggle {
@@ -226,7 +285,7 @@ ul {
     position: relative;
     background: linear-gradient(135deg, var(--dark-navy) 0%, #1e3a6e 60%, var(--dark-red) 100%);
     color: var(--white);
-    padding: 95px 0 130px;
+    padding: 90px 0 125px;
     text-align: center;
 }
 
@@ -248,21 +307,21 @@ ul {
 }
 
 .hero-content h2 {
-    font-size: 2.2rem;
+    font-size: 2.15rem;
     font-weight: 800;
     margin-bottom: 16px;
     line-height: 1.35;
 }
 
 .hero-content p {
-    font-size: 1.08rem;
+    font-size: 1.06rem;
     color: #e2e8f0;
     margin-bottom: 32px;
 }
 
 .hero-search-box {
     display: flex;
-    max-width: 650px;
+    max-width: 660px;
     margin: 0 auto;
     background: var(--white);
     border-radius: 50px;
@@ -315,7 +374,7 @@ ul {
 
 .pillar-card {
     background: var(--white);
-    padding: 32px 26px;
+    padding: 30px 25px;
     border-radius: var(--radius);
     box-shadow: var(--shadow-md);
     border-top: 4px solid var(--accent-blue);
@@ -333,16 +392,16 @@ ul {
 }
 
 .pillar-icon {
-    width: 56px;
-    height: 56px;
+    width: 54px;
+    height: 54px;
     background: rgba(59, 113, 202, 0.1);
     color: var(--accent-blue);
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.6rem;
-    margin-bottom: 18px;
+    font-size: 1.5rem;
+    margin-bottom: 16px;
 }
 
 .highlight-card .pillar-icon {
@@ -351,14 +410,14 @@ ul {
 }
 
 .pillar-card h3 {
-    font-size: 1.25rem;
+    font-size: 1.22rem;
     color: var(--dark-navy);
     margin-bottom: 10px;
 }
 
 .pillar-card p {
     color: var(--text-muted);
-    font-size: 0.95rem;
+    font-size: 0.94rem;
     margin-bottom: 18px;
 }
 
@@ -372,11 +431,11 @@ ul {
 }
 
 /* =========================================
-   عناوين الأقسام والتصفية (Sections & Filters)
+   عناوين الأقسام والتصفية
    ========================================= */
 .section-header {
     text-align: center;
-    max-width: 720px;
+    max-width: 740px;
     margin: 0 auto 45px;
 }
 
@@ -384,7 +443,6 @@ ul {
     color: var(--primary-red);
     font-weight: 700;
     font-size: 0.9rem;
-    text-transform: uppercase;
     display: block;
     margin-bottom: 6px;
 }
@@ -414,7 +472,7 @@ ul {
     border-radius: 30px;
     font-family: inherit;
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     color: var(--text-main);
     cursor: pointer;
     transition: var(--transition);
@@ -428,7 +486,7 @@ ul {
 }
 
 /* =========================================
-   بطاقات البرامج التكوينية (Programs Grid)
+   بطاقات أنواع التدريبات (Programs Grid)
    ========================================= */
 .programs-grid {
     display: grid;
@@ -494,37 +552,140 @@ ul {
 }
 
 /* =========================================
-   شريط الإحصائيات (Stats Banner)
+   قائمة المؤطرين والمدربين (Instructors Grid)
    ========================================= */
-.stats-banner {
-    background: var(--primary-red);
-    color: var(--white);
-    padding: 55px 0;
-}
-
-.stats-grid {
+.instructors-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+    gap: 22px;
+}
+
+.instructor-card {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 24px 20px;
     text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
-.stat-item i {
-    font-size: 2.2rem;
+.instructor-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-red);
+    box-shadow: var(--shadow-md);
+}
+
+.inst-avatar {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 14px;
+    background: linear-gradient(135deg, var(--dark-navy), var(--accent-blue));
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+    border: 3px solid #e2e8f0;
+}
+
+.inst-role {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--primary-red);
+    background: rgba(217, 30, 38, 0.08);
+    padding: 2px 10px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+}
+
+.instructor-card h3 {
+    font-size: 1.15rem;
+    color: var(--dark-navy);
+    margin-bottom: 8px;
+}
+
+.instructor-card p {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.inst-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.inst-tags span {
+    background: var(--bg-light);
+    color: var(--dark-navy);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 4px;
+}
+
+/* =========================================
+   الجمعيات الشريكة والتنسيقية (Partners Grid)
+   ========================================= */
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+.partner-card {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-right: 4px solid var(--accent-blue);
+    border-radius: var(--radius);
+    padding: 26px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.partner-card:hover {
+    border-right-color: var(--primary-red);
+    box-shadow: var(--shadow-md);
+}
+
+.partner-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(59, 113, 202, 0.1);
+    color: var(--accent-blue);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    margin-bottom: 14px;
+}
+
+.partner-type {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent-blue);
+    margin-bottom: 6px;
+}
+
+.partner-card h3 {
+    font-size: 1.12rem;
+    color: var(--dark-navy);
     margin-bottom: 10px;
-    opacity: 0.9;
 }
 
-.stat-number {
-    display: block;
-    font-size: 2.4rem;
-    font-weight: 800;
-    line-height: 1.2;
-}
-
-.stat-item p {
-    font-size: 0.95rem;
-    font-weight: 600;
+.partner-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
 }
 
 /* =========================================
@@ -564,12 +725,16 @@ ul {
 
 .btn-outline-sm {
     display: inline-block;
+    background: transparent;
     border: 1.5px solid var(--accent-blue);
     color: var(--accent-blue);
-    padding: 5px 14px;
+    padding: 6px 14px;
     border-radius: 6px;
+    font-family: inherit;
     font-size: 0.85rem;
     font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
 }
 
 .btn-outline-sm:hover {
@@ -588,82 +753,174 @@ ul {
 }
 
 /* =========================================
-   المستجدات والشركاء (News & Partners)
+   نافذة تسجيل الدخول (Login Modal)
    ========================================= */
-.news-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 24px;
-    margin-bottom: 50px;
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 33, 61, 0.75);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 20px;
 }
 
-.news-card {
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-box {
     background: var(--white);
-    border-radius: var(--radius);
-    overflow: hidden;
-    box-shadow: var(--shadow-sm);
-    border: 1px solid var(--border-color);
-    padding: 24px;
+    width: 100%;
+    max-width: 440px;
+    border-radius: 14px;
+    padding: 32px 28px;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    border-top: 5px solid var(--primary-red);
+    animation: modalFadeIn 0.25s ease;
 }
 
-.news-tag {
-    display: inline-block;
-    background: rgba(59, 113, 202, 0.12);
-    color: var(--accent-blue);
-    font-weight: 700;
-    font-size: 0.8rem;
-    padding: 3px 12px;
-    border-radius: 20px;
-    margin-bottom: 12px;
+@keyframes modalFadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
-.news-date {
-    display: block;
-    font-size: 0.82rem;
-    color: var(--text-muted);
-    margin-bottom: 8px;
+.modal-close {
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    background: var(--bg-light);
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: var(--transition);
 }
 
-.news-body h3 {
-    font-size: 1.12rem;
-    color: var(--dark-navy);
-    margin-bottom: 10px;
+.modal-close:hover {
+    background: var(--primary-red);
+    color: var(--white);
 }
 
-.news-body p {
-    font-size: 0.92rem;
-    color: var(--text-muted);
-}
-
-.partners-section {
-    background: var(--white);
-    padding: 30px;
-    border-radius: var(--radius);
+.modal-header {
     text-align: center;
-    border: 1px solid var(--border-color);
-}
-
-.partners-section h3 {
-    font-size: 1.25rem;
-    color: var(--dark-navy);
     margin-bottom: 20px;
 }
 
-.partners-list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
+.modal-logo {
+    width: 68px;
+    margin-bottom: 8px;
 }
 
-.partner-pill {
-    background: var(--bg-light);
-    border: 1px solid var(--border-color);
-    padding: 8px 18px;
-    border-radius: 30px;
-    font-weight: 700;
-    font-size: 0.88rem;
+.modal-header h3 {
+    font-size: 1.35rem;
     color: var(--dark-navy);
+}
+
+.modal-header p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.role-selector {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.role-btn {
+    background: var(--bg-light);
+    border: 1.5px solid var(--border-color);
+    padding: 8px 6px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.role-btn.active {
+    background: rgba(217, 30, 38, 0.08);
+    border-color: var(--primary-red);
+    color: var(--primary-red);
+}
+
+.login-form .form-group {
+    margin-bottom: 16px;
+}
+
+.login-form label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: var(--dark-navy);
+}
+
+.input-icon-wrap {
+    position: relative;
+}
+
+.input-icon-wrap i {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+}
+
+.input-icon-wrap input {
+    width: 100%;
+    padding: 11px 40px 11px 14px;
+    border: 1.5px solid var(--border-color);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.92rem;
+    outline: none;
+    transition: var(--transition);
+}
+
+.input-icon-wrap input:focus {
+    border-color: var(--accent-blue);
+}
+
+.login-feedback {
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-align: center;
+    color: var(--accent-blue);
+}
+
+.btn-submit-login {
+    width: 100%;
+    background: var(--primary-red);
+    color: var(--white);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-submit-login:hover {
+    background: var(--dark-red);
 }
 
 /* =========================================
@@ -761,7 +1018,7 @@ ul {
 /* =========================================
    التجاوب مع شاشات الهواتف (Responsive)
    ========================================= */
-@media (max-width: 900px) {
+@media (max-width: 960px) {
     .mobile-menu-toggle {
         display: block;
     }
@@ -781,10 +1038,22 @@ ul {
         display: block;
     }
 
-    .main-nav ul {
+    .main-nav > ul {
         flex-direction: column;
         align-items: flex-start;
-        gap: 14px;
+        gap: 12px;
+    }
+
+    .has-dropdown .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border-top: none;
+        border-right: 2px solid var(--primary-red);
+        margin-right: 12px;
+        margin-top: 6px;
     }
 
     .hero-content h2 {
