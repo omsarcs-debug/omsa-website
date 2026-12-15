@@ -580,19 +580,29 @@ ul {
 }
 
 .inst-avatar {
-  width: 68px;
-  height: 68px;
-  margin: 0 auto 14px;
-  background: linear-gradient(135deg, var(--white), #f8fafc);
-  color: var(--white);
-  border-radius: 50%;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.7rem;
-  border: 3px solid #e2e8f0;
+  width: 68px !important;
+  height: 68px !important;
+  max-width: 68px !important;
+  max-height: 68px !important;
+  margin: 0 auto 14px !important;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 3px solid #e2e8f0 !important;
 }
+
+.inst-avatar img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+  display: block !important;
+}
+
 
 .inst-avatar img {
   width: 100%;
