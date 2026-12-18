@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // نظام تسجيل المنخرطين + توليد QR Code + الربط مع Google Sheets
-    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/ضع_رابط_التطبيق_هنا/exec';
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwQy2NShiq7UEvn47_jxejxGJHjDbuTysF8POce13sLQlt47LBepaqR8ZHcRnqlAbzD/exec';
     const regForm = document.getElementById('memberRegisterForm');
     if (regForm) {
         regForm.addEventListener('submit', async (e) => {
