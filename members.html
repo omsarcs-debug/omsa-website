@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل المنخرطين و QR Code | O.M.S.A</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="emergency-ticker">
+                <span class="badge-urgent"><i class="fa-solid fa-phone-volume"></i> التنسيق الجهوي:</span>
+                <a href="tel:0609604626">0609604626</a> |
+                <a href="tel:0617049481">0617049481</a> |
+                <a href="tel:0600951523">0600951523</a> |
+                <a href="tel:0705180106">0705180106</a> |
+                <a href="tel:0706117110">0706117110</a>
+            </div>
+            <div class="lang-switcher">
+                <a href="index.html" class="lang-btn active">العربية</a>
+                <a href="zgh.html" class="lang-btn">ⵜⴰⵎⴰⵣⵉⵖⵜ</a>
+                <a href="fr.html" class="lang-btn">Français</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <a href="index.html" class="brand-box">
+                <img src="images/logo.png" alt="شعار O.M.S.A" class="brand-logo">
+                <div class="brand-titles">
+                    <span class="region-tag">جهة الدار البيضاء - سطات</span>
+                    <h1>المنظمة المغربية للإغاثة والإنقاذ</h1>
+                    <p class="tifinagh-name">ⵜⴰⵏⵎⴰⵍⴰⵢⵜ ⵜⴰⵎⵖⵔⵉⴱⵉⵢⵜ ⵏ ⵓⵖⴰⵡⵍ ⴷ ⵓⵙⵙⵏⵊⵎ</p>
+                    <p class="french-name">Organisation Marocaine de Secours &amp; l'aide (O.M.S.A)</p>
+                </div>
+            </a>
+            <button class="mobile-menu-toggle" aria-label="فتح القائمة"><i class="fa-solid fa-bars"></i></button>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="news.html">الأخبار</a></li>
+                    <li><a href="announcements.html">الإعلانات</a></li>
+                    <li><a href="trainings.html">التدريبات</a></li>
+                    <li><a href="instructors.html">المؤطرون</a></li>
+                    <li><a href="branches.html">الفروع</a></li>
+                    <li><a href="positions.html">الوضعيات الإسعافية</a></li>
+                    <li><a href="partners.html">الشركاء</a></li>
+                    <li><a href="donations.html">التبرعات</a></li>
+                    <li><a href="members.html" class="btn-login-nav active"><i class="fa-solid fa-id-card"></i> تسجيل المنخرطين</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-social-bar">
+        <div class="container page-social-flex">
+            <span class="page-social-title"><i class="fa-solid fa-share-nodes"></i> حسابات المنظمة الرسمية:</span>
+            <div class="social-links">
+                <a href="https://youtube.com/@omsa.casa-settat?si=MXk586uP0c_uy7a7" target="_blank" class="social-btn social-yt" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.facebook.com/share/1PoiX7Lgrm/" target="_blank" class="social-btn social-fb" title="Facebook 1"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.facebook.com/share/1FBKRZEM85/" target="_blank" class="social-btn social-fb" title="Facebook 2"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.tiktok.com/@omsaomsa.casa.statte" target="_blank" class="social-btn social-tt" title="TikTok: @omsaomsa.casa.statte"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/omsa.rcs" target="_blank" class="social-btn social-ig" title="Instagram: @omsa.rcs"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.threads.net/@omsa.rcs" target="_blank" class="social-btn social-th" title="Threads: @omsa.rcs"><i class="fa-brands fa-threads"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <section class="page-banner"><div class="container"><h2>فضاء تسجيل المنخرطين وكشف المعلومات</h2><p>تسجيل جديد مرتبط بملفات Google Sheets / Docs مع استخراج بطاقة QR Code فورية لكل مسجل.</p></div></section>
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="form-panel" style="margin-bottom:32px;">
+                <h3 style="color:#14213d;margin-bottom:14px;"><i class="fa-solid fa-magnifying-glass"></i> البحث وكشف معلومات منخرط</h3>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                    <input type="text" id="searchMemberInput" placeholder="أدخل رقم البطاقة الوطنية أو الرقم التسلسلي (OMSA-2026-...) أو الهاتف" style="flex:1;min-width:220px;padding:10px 14px;border:1.5px solid #e1e8f0;border-radius:8px;font-family:inherit;">
+                    <button type="button" id="searchMemberBtn" class="btn-secondary"><i class="fa-solid fa-search"></i> بحث</button>
+                </div>
+                <div id="searchMemberOutput"></div>
+            </div>
+
+            <div class="form-panel">
+                <h3 style="color:#d91e26;margin-bottom:16px;"><i class="fa-solid fa-user-plus"></i> تسجيل منخرط أو متدرب جديد</h3>
+                <form id="memberRegisterForm">
+                    <div class="form-row">
+                        <div class="form-group"><label>الاسم الكامل</label><input type="text" id="fullName" required placeholder="مثال: محمد بنعلي"></div>
+                        <div class="form-group"><label>رقم البطاقة الوطنية (CIN)</label><input type="text" id="cin" required placeholder="مثال: AB123456"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>رقم الهاتف</label><input type="tel" id="phone" required placeholder="06XXXXXXXX"></div>
+                        <div class="form-group"><label>الفرع</label>
+                            <select id="branch">
+                                <option>الحي المحمدي</option><option>سيدي رحال الشاطئ</option><option>سيدي بنور</option>
+                                <option>بوسكورة - النواصر</option><option>سيدي معروف</option><option>مولاي رشيد</option>
+                                <option>المحمدية</option><option>سطات</option><option>الجديدة</option><option>برشيد</option><option>بنسليمان</option><option>مديونة</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>الصفة</label><select id="memberRole"><option>متدرب</option><option>منخرط متطوع</option><option>مسعف</option><option>مؤطر</option></select></div>
+                        <div class="form-group"><label>نوع التكوين</label><select id="trainingType"><option>PSC1</option><option>PSE1</option><option>PSE2</option><option>SST</option><option>CFAPSE</option><option>FFC</option><option>PFA</option><option>PDM</option><option>رعاية المسنين</option></select></div>
+                    </div>
+                    <button type="submit" class="btn-primary"><i class="fa-solid fa-qrcode"></i> تسجيل واستخراج كود QR</button>
+                </form>
+
+                <div id="registerResult" class="member-card-result">
+                    <h3 style="color:#14213d;">تم التسجيل بنجاح! بطاقة المنخرط:</h3>
+                    <p><strong>الرقم التسلسلي:</strong> <span id="resId"></span></p>
+                    <p><strong>الاسم:</strong> <span id="resName"></span> | <strong>CIN:</strong> <span id="resCin"></span></p>
+                    <p><strong>الفرع:</strong> <span id="resBranch"></span> | <strong>الصفة:</strong> <span id="resRole"></span></p>
+                    <div id="qrcodeContainer"></div>
+                    <br>
+                    <button type="button" class="btn-secondary" onclick="window.print()"><i class="fa-solid fa-print"></i> طباعة البطاقة</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="O.M.S.A">
+                    <div>
+                        <h4>المنظمة المغربية للإغاثة والإنقاذ</h4>
+                        <span>جهة الدار البيضاء - سطات</span>
+                    </div>
+                </div>
+                <p>ⵜⴰⵏⵎⴰⵍⴰⵢⵜ ⵜⴰⵎⵖⵔⵉⴱⵉⵢⵜ ⵏ ⵓⵖⴰⵡⵍ ⴷ ⵓⵙⵙⵏⵊⵎ<br>Organisation Marocaine de Secours &amp; l'aide</p>
+            </div>
+            <div class="footer-links">
+                <h4>روابط ومواقع التواصل</h4>
+                <div class="social-links" style="margin-bottom:12px;">
+                    <a href="https://youtube.com/@omsa.casa-settat?si=MXk586uP0c_uy7a7" target="_blank" class="social-btn social-yt" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.facebook.com/share/1PoiX7Lgrm/" target="_blank" class="social-btn social-fb" title="Facebook 1"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.facebook.com/share/1FBKRZEM85/" target="_blank" class="social-btn social-fb" title="Facebook 2"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@omsaomsa.casa.statte" target="_blank" class="social-btn social-tt" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/omsa.rcs" target="_blank" class="social-btn social-ig" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.threads.net/@omsa.rcs" target="_blank" class="social-btn social-th" title="Threads"><i class="fa-brands fa-threads"></i></a>
+                </div>
+                <ul>
+                    <li><a href="news.html">الأخبار</a></li>
+                    <li><a href="announcements.html">الإعلانات</a></li>
+                    <li><a href="trainings.html">التدريبات</a></li>
+                    <li><a href="members.html">تسجيل المنخرطين</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>التواصل الجهوي</h4>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-phone"></i> 0609604626 / 0617049481</li>
+                    <li><i class="fa-solid fa-mobile-screen"></i> 0600951523 / 0705180106</li>
+                    <li><i class="fa-solid fa-headset"></i> 0706117110</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> المنظمة المغربية للإغاثة والإنقاذ (O.M.S.A) - جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
